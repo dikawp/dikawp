@@ -30,7 +30,7 @@ var dikawp = map[string]any{
         "languages":  {"PHP", "C#", "Go", "JavaScript", "Python"},
         "frameworks": {"Laravel", ".NET", "Vue", "Next.js", "Elysia.js"},
         "databases":  {"MySQL", "PostgreSQL", "Firebase", "Supabase"},
-        "tools":      {"Git", "Docker", "Postman", "Apidog"},
+        "tools":      {"Figma", "Git", "Docker", "DBeaver", "Postman", "Apidog"},
     },
 
     "website": "https://dikawp.my.id/",
