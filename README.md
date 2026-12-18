@@ -27,10 +27,10 @@ var dikawp = map[string]any{
     "focus":    "Web Development",
 
     "techStack": map[string][]string{
-        "languages":  {"PHP", "C#", "Go", "JavaScript", "Python"},
+        "languages":  {"Php", "C#", "Go", "JavaScript", "Python"},
         "frameworks": {"Laravel", ".NET", "Vue", "Next.js", "Elysia.js"},
         "databases":  {"MySQL", "PostgreSQL", "Firebase", "Supabase"},
-        "tools":      {"Figma", "Git", "Docker", "DBeaver", "Postman", "Apidog"},
+        "tools":      {"Figma", "Git", "Docker", "DBeaver", "Apidog"},
     },
 
     "website": "https://dikawp.my.id/",
